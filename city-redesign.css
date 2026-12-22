@@ -1,0 +1,54 @@
+/* City section: light presentation and original monochrome architectural illustration. */
+.city {
+  --soft:#4b576e; --rule:#dce1ee; --panel:rgba(255,255,255,.94); --link:#274194;
+  background:#f4f6fb; color:#181d36; position:relative; overflow:hidden;
+}
+.city > .wrap { position:relative; }
+.city .city-intro {
+  position:relative; isolation:isolate; display:grid; grid-template-columns:minmax(0,1fr) auto;
+  align-items:start; gap:clamp(1rem,4vw,3rem);
+  padding:clamp(1.2rem,2vw,1.8rem) 0 clamp(3.2rem,6vw,5.2rem);
+  min-height:clamp(22rem,34vw,31rem); border-bottom:1px solid #d5ddec;
+}
+.city .city-intro::before {
+  content:""; position:absolute; z-index:-1; pointer-events:none;
+  inset:-2.4rem -7vw 0 28%;
+  background:url("assets/barnaul-architecture.svg") right bottom / min(100%,56rem) auto no-repeat;
+  opacity:.48; -webkit-mask-image:linear-gradient(to right,transparent 0%,#000 47%); mask-image:linear-gradient(to right,transparent 0%,#000 47%);
+}
+.city .city-copy { max-width:53rem; align-self:center; position:relative; }
+.city .eyebrow { color:var(--link); letter-spacing:.08em; }
+.city h2 { font-size:clamp(2.25rem,4.6vw,4.85rem); line-height:1.04; letter-spacing:-.064em; font-weight:690; max-width:17ch; margin:.85rem 0 1.45rem; }
+.city .intro { font-size:clamp(1.05rem,1.62vw,1.29rem); line-height:1.68; max-width:40rem; color:var(--soft); }
+.city .city-intro .source { margin-top:1.5rem; display:inline-flex; align-items:center; gap:.65rem; }
+.city .city-intro .source::after { content:"↗"; }
+.city .crest { position:relative; align-self:start; display:grid; place-items:center;
+  width:clamp(4.8rem,9vw,8rem); aspect-ratio:1; background:#fff;
+  border:1px solid #dce1ee; box-shadow:0 .5rem 1.8rem #2d447c10; border-radius:1.2rem; }
+.city .crest img { width:62%; height:auto; filter:none; }
+.city .municipal-grid { gap:clamp(.8rem,1.8vw,1.4rem); margin-top:1.4rem; }
+.city .project { position:relative; background:var(--panel); border:1px solid var(--rule);
+  padding:clamp(1.35rem,3vw,2.4rem); border-radius:1.2rem; box-shadow:0 .5rem 1.6rem #263b7010;
+  gap:1rem; }
+.city .project h3 { font-size:clamp(1.45rem,2.3vw,2.16rem); line-height:1.13; color:#18213d; letter-spacing:-.04em; }
+.city .status { display:inline-flex; align-items:center; gap:.45rem; border-radius:100px; padding:.38rem .72rem; font-size:.79rem; }
+.city .status.live { color:#166542; background:#e3f3ea; }
+.city .status.live::before { content:""; width:.44rem; height:.44rem; border-radius:50%; background:#239964; }
+.city .status.pilot { color:#274194; background:#e7edfc; }
+.city .project .source { display:inline-flex; align-items:center; gap:.8rem; padding:.76rem .95rem;
+  border:1px solid #d1d9ed; border-radius:.65rem; background:#f8faff; text-decoration:none; font-size:.91rem; }
+.city .project .source::after { content:"↗"; }
+.city .project .source:hover { background:#e7edfc; border-color:#acbce3; }
+.city .feature { background:linear-gradient(120deg,#e9eefb,#f7f9ff); border:1px solid #d5deef;
+  border-radius:1.35rem; gap:clamp(1.5rem,4vw,3.7rem); margin-top:1.4rem; padding:clamp(1.5rem,3.6vw,3.4rem); }
+.city .feature h3 { color:#1d2a56; max-width:none; font-size:clamp(2rem,3.5vw,3.4rem); letter-spacing:-.055em; }
+.city .workflow { gap:.6rem; }
+.city .workflow li { background:#fff; padding:.75rem 1rem; border:1px solid #e0e5f0; border-radius:.75rem; color:#283a64; }
+.city .workflow li::before { color:#254092; background:#e8eefb; }
+@media(max-width:760px){
+  .city .city-intro { grid-template-columns:minmax(0,1fr) auto; min-height:0; padding-bottom:3.1rem; }
+  .city h2 { font-size:clamp(2.03rem,6vw,3rem); letter-spacing:-.05em; }
+  .city .city-intro::before{inset:0 -2rem 0 13%;opacity:.29;background-size:auto 72%;mask-image:linear-gradient(to right,transparent 8%,#000 60%)}
+  .city .crest { width:clamp(3.6rem,14vw,5.5rem); border-radius:.8rem; }
+}
+@media(max-width:420px){.city .city-intro { grid-template-columns:1fr;gap:.8rem; }.city .crest { grid-row:1; justify-self:end; width:3.8rem; }.city .city-intro::before{inset:0 -1rem 0 0; opacity:.22; background-position:right 5% bottom 0; background-size:auto 67%;}.city .city-copy {grid-row:2;}.city h2{max-width:none;}}

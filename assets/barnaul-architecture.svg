@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 490" fill="none" role="img" aria-label="Стилизованный архитектурный силуэт Барнаула">
+<defs>
+ <pattern id="win" width="43" height="39" patternUnits="userSpaceOnUse"><path d="M13 7h17v23H13zM21.5 7v23M13 19h17" stroke="#6f87bc" stroke-width="1.25"/><path d="M10 33h23" stroke="#6f87bc" stroke-width="1"/></pattern>
+ <pattern id="arch" width="48" height="55" patternUnits="userSpaceOnUse"><path d="M12 46V24a12 12 0 0 1 24 0v22zM24 13v33" stroke="#6f87bc" stroke-width="1.5"/><path d="M10 46h28" stroke="#6f87bc"/></pattern>
+ <pattern id="civic" width="30" height="37" patternUnits="userSpaceOnUse"><path d="M9 7h12v22H9zM7 31h16" stroke="#6f87bc" stroke-width="1"/></pattern>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7c6e7" stop-opacity=".21"/><stop offset="1" stop-color="#8da4d6" stop-opacity=".045"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7992c2" stop-opacity=".2"/><stop offset=".42" stop-color="#6380b5"/><stop offset="1" stop-color="#6380b5" stop-opacity=".45"/></linearGradient>
+</defs>
+<!-- The composition is intentionally stylized, not a surveyed elevation. -->
+<g stroke="url(#line)" stroke-width="1.2" opacity=".5">
+ <path d="M20 441h865M38 456h807M268 472h604"/>
+ <path d="M58 408v-88l48-26 48 26v88M154 313v-33h87v128M163 292h68M76 330h60M77 352h58M77 380h58"/>
+ <path d="M738 406V298l58-26 56 26v108M753 302h85M758 322h74M757 344h74M757 374h74"/>
+</g>
+<!-- Дом под шпилем: central clock tower and two classical wings -->
+<g stroke="#536fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M174 409V280l21-15 17-25 196-13v-24l33-16 25-1 32 16v27l192 12 19 24 27 18v126z" fill="url(#paper)"/>
+ <path d="M187 281h218m95 0h223M192 299h212m99 0h212M192 401h212m99 0h212"/>
+ <path d="M209 240l-16 24 213-11m94 0 209 12-19-24M209 240l196-13m95 1 190 13"/>
+ <path d="M205 302h194v84H205zM511 302h193v84H511z" fill="url(#win)" stroke-width="1.4"/>
+ <path d="M201 390h206v18H201zM501 390h207v18H501z" fill="url(#arch)" stroke-width="1.2"/>
+ <path d="M399 409V269h108v140z" fill="url(#paper)"/>
+ <path d="M405 309h96v90h-96z" fill="url(#win)" stroke-width="1.25"/>
+ <path d="M399 331h108M399 371h108M394 409h118"/>
+ <path d="M407 268v-39l8-10v-24h76v24l9 10v39z" fill="url(#paper)"/>
+ <path d="M402 228h103M405 240h97M411 252h84"/>
+ <path d="M414 194v-28l8-8h60l9 8v28z"/>
+ <circle cx="453" cy="177" r="11" stroke-width="2.2"/><path d="M453 169v8l6 4"/>
+ <path d="M422 158v-14h61v14M431 143l22-19 22 19M437 127v-12h32v12M445 115l8-12 8 12"/>
+ <path d="M453 103V25M453 25l-4 13h8zM453 57h22l-8-6m8 6-8 6"/>
+ <path d="M432 223h42v27h-42zM441 229v15M465 229v15"/>
+ <path d="M415 290h76M424 288v-12m15 12v-12m14 12v-12m14 12v-12m15 12v-12" stroke-width="1.6"/>
+ <path d="M217 284v105M253 284v105M292 284v105M331 284v105M371 284v105M531 284v105M570 284v105M609 284v105M648 284v105M687 284v105" stroke-width="1" opacity=".66"/>
+</g>
+<!-- Classical civic ensemble and an obelisk, inspired by the historic centre. -->
+<g stroke="#6f87bc" stroke-width="1.7" stroke-linejoin="round" opacity=".87">
+ <path d="M32 409v-91h125v91zM22 318l73-37 72 37zM35 326h119M43 332h106v65H43z" fill="url(#paper)"/>
+ <path d="M47 335v64m11-64v64m35-64v64m11-64v64m35-64v64m10-64v64M32 404h125"/>
+ <path d="M60 341h30v55H60zM110 341h25v55h-25z" fill="url(#civic)" stroke-width="1"/>
+ <path d="M791 409h63v-9h-7v-11h-49v11h-7zM805 389l6-108 11-22 11 22 7 108z" fill="url(#paper)"/>
+ <path d="M812 281h20M809 372h27M803 389h39M815 310h14M816 314h12"/>
+</g>
+<g stroke="#6f87bc" stroke-width="1" opacity=".28" stroke-dasharray="4 8"><path d="M453 7v421M95 260v160M822 245v175"/></g>
+</svg>
