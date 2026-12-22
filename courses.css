@@ -1,0 +1,46 @@
+/* Education products in a five-program portfolio. */
+.deck-courses .courses-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.75rem}
+.deck-courses .courses-heading .deck-title{max-width:none}
+.deck-courses .courses-heading .deck-lead{margin-bottom:0}
+.courses-count{display:flex;align-items:center;gap:.65rem;flex:none;border:1px solid #cbd5ec;border-radius:.75rem;background:#e8eefb;padding:.65rem 1rem;color:#28449b}
+.courses-count strong{font-size:2.8rem;line-height:1;letter-spacing:-.065em}
+.courses-count span{font-weight:650;font-size:.92rem}
+.courses-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.85rem}
+.course-card{grid-column:span 2;position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;padding:1.3rem;background:#fff;border:1px solid #ced6e7;border-radius:.8rem;min-width:0}
+.course-card:nth-child(-n+2){grid-column:span 3;background:linear-gradient(130deg,#e7f0fd,#fff)}
+.course-card-head{display:flex;justify-content:space-between;align-items:center;width:100%;gap:.55rem;min-width:0}
+.course-tag{font:650 .72rem/1.2 var(--mono,monospace);color:#274194;text-transform:uppercase;letter-spacing:.015em;padding:.3rem .5rem;border-radius:.25rem;background:#e8eefb}
+.course-hours{color:#314ba1;line-height:1;font-size:.72rem;font-weight:560;white-space:nowrap}
+.course-hours b{font-size:1.8rem;letter-spacing:-.055em;color:#284091}
+.course-card h3{font-size:clamp(1.2rem,2.4vw,2rem);line-height:1.13;letter-spacing:-.035em;margin:.1rem 0 0;color:#1a2446}
+.course-card p{font-size:1rem;line-height:1.4;color:#454c60;margin:0}
+.course-card .source{margin-top:auto;font-size:.88rem}
+@media(min-width:900px) and (min-aspect-ratio:4/3){
+ .deck-courses .deck-inner{padding-top:2.45cqw}
+ .deck-courses .courses-heading{gap:2cqw;margin:0 0 1cqw}
+ .deck-courses .courses-heading .deck-title{font-size:3.7cqw;margin:.5cqw 0 .8cqw}
+ .deck-courses .courses-heading .deck-lead{font-size:1.23cqw;max-width:66cqw}
+ .courses-count{gap:.7cqw;padding:.65cqw 1.1cqw;border-radius:.8cqw}
+ .courses-count strong{font-size:3.9cqw}
+ .courses-count span{font-size:1.1cqw}
+ .courses-grid{flex:1;min-height:0;grid-template-rows:minmax(0,.85fr) minmax(0,1.15fr);gap:1cqw}
+ .course-card{gap:.65cqw;padding:1.2cqw 1.55cqw;border-radius:.8cqw}
+ .course-card-head{gap:.55cqw}
+ .course-tag{font-size:.75cqw;padding:.3cqw .5cqw;border-radius:.25cqw}
+ .course-hours{font-size:.82cqw}
+ .course-hours b{font-size:2.4cqw}
+ .course-card h3{font-size:1.86cqw;margin:.45cqw 0 0;line-height:1.12;max-width:100%}
+ .course-card:nth-child(-n+2) h3{font-size:2.1cqw}
+ .course-card p{font-size:1.18cqw;line-height:1.38}
+ .course-card .source{font-size:1.03cqw}
+}
+@media(max-width:760px){.deck-courses .courses-heading{align-items:flex-start;flex-direction:column}.courses-grid{grid-template-columns:1fr}.course-card,.course-card:nth-child(-n+2){grid-column:auto}.course-card h3{margin-top:.4rem}.courses-count{padding:.45rem .75rem}}
+@media screen and (prefers-reduced-motion:no-preference){
+ .deck-courses.is-current .courses-heading,.deck-courses.is-current .course-card{animation:deck-reveal .48s cubic-bezier(.17,.72,.23,1) both}
+ .deck-courses.is-current .courses-heading{animation-delay:.06s}
+ .deck-courses.is-current .course-card:nth-child(1){animation-delay:.16s}
+ .deck-courses.is-current .course-card:nth-child(2){animation-delay:.23s}
+ .deck-courses.is-current .course-card:nth-child(3){animation-delay:.30s}
+ .deck-courses.is-current .course-card:nth-child(4){animation-delay:.37s}
+ .deck-courses.is-current .course-card:nth-child(5){animation-delay:.44s}
+}
