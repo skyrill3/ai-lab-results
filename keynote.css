@@ -1,0 +1,168 @@
+/* RANHiGS laboratory keynote — editorial visual system. No synthetic artwork. */
+.slide-deck { --key-ink:#14233b; --key-muted:#4c5a6d; --key-blue:#234ca1; --key-paper:#f7f8fa; --key-line:#d8dee7; --key-green:#16714e }
+.deck-slide:not(.deck-cover):not(.deck-next){background:var(--key-paper);color:var(--key-ink);--soft:var(--key-muted);--rule:var(--key-line);--link:var(--key-blue);--panel:#fff}
+.deck-slide:not(.deck-cover):not(.deck-next) .deck-title,.deck-slide:not(.deck-cover):not(.deck-next) h2,.deck-slide:not(.deck-cover):not(.deck-next) h3{color:var(--key-ink)}
+.deck-slide:not(.deck-cover) .deck-inner>.eyebrow,.deck-city .city-copy>.eyebrow{display:flex;align-items:center;gap:.7em;letter-spacing:.095em}
+.deck-slide:not(.deck-cover) .deck-inner>.eyebrow::before,.deck-city .city-copy>.eyebrow::before{content:"";width:2.1em;height:2px;flex:none;background:currentColor}
+.deck-slide:not(.deck-cover) .deck-frame::after{content:attr(data-folio);position:absolute;right:4.6%;bottom:2.2%;color:#67768a;font:550 .68rem/1 var(--mono,monospace);letter-spacing:.10em;pointer-events:none}
+.deck-slide:not(.deck-cover) .deck-frame::before{content:"ЛАБОРАТОРИЯ ИИ · 2026";position:absolute;left:4.6%;bottom:2.2%;color:#67768a;font:550 .68rem/1 var(--mono,monospace);letter-spacing:.075em;pointer-events:none}
+.deck-slide .project,.deck-slide .course-card{box-shadow:none}
+.deck-controls{background:#17283eea;border:1px solid #ffffff39}
+
+/* 01 / Cover: a restrained keynote opening, accent on the results. */
+.deck-cover .report-cover{background:#122238}
+.report-cover::before{background-image:linear-gradient(90deg,#b5c7ff0b 1px,transparent 1px),linear-gradient(#b5c7ff0b 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(90deg,transparent 46%,#000)}
+.report-cover::after{background:linear-gradient(90deg,transparent 56%,#bfcee024 56%,transparent 56.1%);}
+.cover-visual .cover-grid{background:none}
+.cover-visual .cover-circuit{opacity:.42}
+.cover-visual-four .cover-proof{background:#1c304d;border:1px solid #3f5879;box-shadow:none}
+.cover-visual-four .metric-environment{background:#214944;border-color:#497d71}
+.cover-visual-four .cover-proof::before{display:none}
+.cover-overline,.cover-message,.cover-affiliation{color:#bfcfe7}
+.cover-start{background:#edf3fa;border-color:#edf3fa}
+.cover-brand img{opacity:.95}
+
+/* 02 / Barnaul: municipal portfolio with a clear operational/development distinction. */
+.deck-city-combined .city-intro{border-color:#cbd3df}
+.deck-city-combined .project{border:1px solid #d1d9e4;background:#fff}
+.deck-city-combined .city-compact-bot{border-top:3px solid #248259}
+.deck-city-combined .city-compact-mentor,.deck-city-combined .city-compact-game{border-top:3px solid #345a9e}
+.deck-city-combined .city-compact-mentor{background:#edf3fa}
+.deck-city-combined .city-compact-bot .status.live{background:#e1f2e9;color:#14643e}
+.deck-city-combined .project .source{background:#f4f7fc;border-color:#d0daeb}
+.deck-city-combined .compact-workflow li{background:#fff;border-color:#bfd0e6}
+.deck-city-combined .compact-preview{border-radius:.42rem;border-color:#c1ccda}
+.deck-city-combined .city-intro::before{opacity:.62}
+
+/* 03 / Community: editorial metrics and a documented timeline. */
+.deck-sir #sir{--sir-border:#d6dee8;--sir-accent:#244e9f;--sir-muted:#45576b}
+.deck-sir #sir .sir-intro strong{color:#223b68}
+.deck-sir #sir .sir-stats{background:#e7eef8;border:1px solid #cfdbe9;gap:0;border-radius:.6rem;overflow:hidden}
+.deck-sir #sir .sir-stats .sir-stat{border:0;border-right:1px solid #c5d1e1;border-radius:0;background:transparent}
+.deck-sir #sir .sir-stats .sir-stat:last-child{border-right:0}
+.deck-sir #sir .sir-stat strong{color:#244996;font-weight:690;letter-spacing:-.055em}
+.deck-sir #sir .sir-stat span{color:#35475d;font-weight:520}
+.deck-sir #sir .sir-columns h4{text-transform:uppercase;font-size:.82rem;letter-spacing:.07em;color:#284778}
+.deck-sir #sir ol{border-left:2px solid #b4c7e3;padding-left:.55rem}
+.deck-sir #sir li::before{border-color:transparent;background:#e6edf7;color:#244e9f;border-radius:.25rem}
+.deck-sir #sir li:last-child{color:#244e9f}
+.deck-sir #sir figure a{border-radius:.35rem}
+.deck-sir #sir figcaption{color:#4e627b}
+.deck-sir #sir .sir-credit{color:#5b6b7f}
+
+/* 04 / Student game: use the real winning-team photograph, not a generated mock-up. */
+.deck-game .deck-game-copy .sir-kicker{color:#2a4d94;letter-spacing:.075em}
+.deck-game .game-time{display:flex;align-items:center;gap:.8rem;margin:0 0 1.15rem;color:#244a98}
+.deck-game .game-time strong{font-size:3rem;line-height:.95;letter-spacing:-.065em;font-weight:680}
+.deck-game .game-time span{max-width:12ch;color:#334c6d;font-size:.95rem;line-height:1.2;font-weight:620}
+.deck-game .deck-game-copy p{line-height:1.48}
+.deck-game-screen details{border-radius:.6rem;border-color:#c8d4e1;background:#14233b}
+.deck-game-screen details:not([open]) summary{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:16/10;background:linear-gradient(0deg,rgba(11,26,44,.93),rgba(11,26,44,.10) 75%),url("assets/sir/2026_12_04_45.jpg") center 48%/cover no-repeat;justify-content:flex-end;align-items:flex-start;text-align:left;padding:1.4rem;color:#fff;text-shadow:0 1px 12px #10213c}
+.deck-game-screen details:not([open]) summary::before{content:"СИР / RE:CODE";color:#d9e7f8;letter-spacing:.10em}
+.deck-game-screen details:not([open]) summary::after{content:"Команда-победитель · фото пресс-службы Академии";font-size:.75rem;color:#d7e1f0;text-shadow:0 1px 5px #14233b}
+.deck-game-screen details:not([open]) summary:hover{filter:brightness(1.07)}
+.deck-game-screen details[open] summary{background:#254a96}
+.deck-game .button,.deck-assistant .button{background:#254a96;border-radius:.38rem}
+
+/* 05 / Courses: distinguish internal skills development from market products. */
+.deck-courses .courses-count{background:#203d78;color:#fff;border-color:#203d78}
+.deck-courses .course-card{border-color:#d1daea;border-top:3px solid #587bb9}
+.deck-courses .course-card:nth-child(-n+2){background:#eaf0f9;border-top-color:#1e4e9a}
+.deck-courses .course-card:nth-child(n+3){border-top-color:#859ab9}
+.deck-courses .course-hours b{color:#244a98}
+.deck-courses .course-card .source{color:#234ca1}
+
+/* 06 / Projects: visual signs matched to the actual function, not simulated interfaces. */
+.deck-projects .academy-grid .project{position:relative;justify-content:flex-start;border:1px solid #d0d9e5;overflow:hidden}
+.project-visual{display:grid;place-items:center;position:relative;overflow:hidden;width:100%;aspect-ratio:2.3/1;background:#e8eef7;color:#244b97;border-radius:.35rem}
+.project-visual svg{display:block;width:52%;height:72%;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.project-visual .visual-help{stroke-width:1.4}
+.project-visual .visual-label{position:absolute;left:.55rem;top:.5rem;font:600 .62rem/1 var(--mono,monospace);letter-spacing:.07em;text-transform:uppercase;color:#48618c}
+.project-visual.visual-platform{background:#213857;color:#fff}
+.project-visual.visual-platform .visual-label{color:#bbcbe1}
+.project-visual.visual-platform img{height:73%;width:auto;max-width:63%;object-fit:contain}
+.deck-projects .academy-grid .project .source{margin-top:auto}
+.deck-projects .academy-grid .status.live{background:#e0f1e7;color:#146742}
+
+/* 07 / Moodle: architectural diagram, not a feature checklist. */
+.deck-assistant .assistant{background:#edf2f7;border:1px solid #ced9e8}
+.deck-assistant .assistant-head{align-items:center}
+.deck-assistant .architecture{background:#fff;border-color:#cbd7e8;border-radius:.5rem}
+.deck-assistant .architecture figcaption{text-transform:uppercase;color:#344e75;font-weight:650;letter-spacing:.085em}
+.deck-assistant .hub{background:#233f76;box-shadow:none;border-radius:.35rem;padding:.6rem 1.25rem}
+.deck-assistant .hub span{color:#c5d8f0}
+.deck-assistant .roles{gap:.65rem}
+.deck-assistant .role{background:#f0f4fa;border-color:#cbd8e9;border-top:2px solid #3762aa;text-align:left}
+.deck-assistant .role h4{color:#203e73}
+.deck-assistant .roles::before,.deck-assistant .role::before,.deck-assistant .hub::after{border-color:#7395c7}
+
+/* 08 / Closing: restrained dark chapter, three future directions. */
+.deck-next,.deck-next .deck-frame{background:#14263f;color:#f0f5fb;--soft:#d7e3f1;--rule:#3d5677;--panel:#203855;--link:#9bbce9}
+.deck-next .deck-inner>.eyebrow,.deck-next .deck-title{color:#eef4fb}
+.deck-next .deck-inner>.eyebrow{color:#a9c5eb}
+.deck-next .deck-frame::before,.deck-next .deck-frame::after{color:#b4c7de!important}
+.deck-next .perspectives-grid{counter-reset:perspective}
+.deck-next .perspectives-grid .project{counter-increment:perspective;position:relative;border:1px solid #47607f;border-top:3px solid #87aad9;background:#203650;justify-content:flex-start}
+.deck-next .perspectives-grid .project::before{content:"0" counter(perspective);font-size:3rem;line-height:1;letter-spacing:-.07em;font-weight:650;color:#b5cdef}
+.deck-next .project h3{color:#fff}
+.deck-next .project p{color:#d2dfed}
+.deck-next .project p strong{color:#f4f8ff}
+@media (min-width:900px) and (min-aspect-ratio:4/3){
+ .deck-slide:not(.deck-cover) .deck-frame::before,.deck-slide:not(.deck-cover) .deck-frame::after{font-size:.64cqw}
+ .deck-slide:not(.deck-cover) .deck-frame::before{left:4.6cqw;bottom:2.25cqw}
+ .deck-slide:not(.deck-cover) .deck-frame::after{right:4.6cqw;bottom:2.25cqw}
+ .report-cover h1{font-size:5.05cqw}
+ .cover-visual-four .cover-proof{min-height:14.9cqw}
+ .cover-visual-four .metric-environment strong{font-size:2cqw}
+ .deck-city-combined .project{border-radius:.65cqw}
+ .deck-sir .deck-inner{padding-top:2.5cqw}
+ .deck-sir #sir h3{font-size:3.45cqw}
+ .deck-sir #sir .sir-stats{margin:.8cqw 0 1.1cqw;border-radius:.55cqw}
+ .deck-sir #sir .sir-stats .sir-stat{gap:.9cqw;padding:.7cqw 1.35cqw}
+ .deck-sir #sir .sir-stat strong{font-size:3.8cqw}
+ .deck-sir #sir .sir-stat span{font-size:1.05cqw}
+ .deck-sir #sir .sir-columns{grid-template-columns:1.08fr .92fr;gap:1.7cqw}
+ .deck-sir #sir .sir-columns h4{font-size:.95cqw;letter-spacing:.08em;margin:.1cqw 0 .55cqw}
+ .deck-sir #sir ol{padding-left:.55cqw;border-left-width:.18cqw}
+ .deck-sir #sir li{font-size:1.17cqw;min-height:2.76cqw}
+ .deck-sir #sir .sir-gallery figure:first-child img{height:12.05cqw}
+ .deck-sir #sir .sir-gallery figure img{height:8cqw}
+ .deck-sir #sir .sir-gallery figure a{border-radius:.4cqw}
+ .deck-game .deck-game-copy .deck-title{font-size:4.35cqw;margin:.6cqw 0 1cqw}
+ .deck-game .game-time{gap:.85cqw;margin:0 0 1.05cqw}
+ .deck-game .game-time strong{font-size:4.6cqw}
+ .deck-game .game-time span{font-size:1.25cqw}
+ .deck-game .deck-game-copy p{font-size:1.24cqw;margin:0 0 1.4cqw}
+ .deck-game-screen details:not([open]) summary{padding:2.2cqw 2cqw;gap:.6cqw;aspect-ratio:16/10;max-height:32cqw}
+ .deck-game-screen details:not([open]) summary::before{font-size:1.08cqw}
+ .deck-game-screen details:not([open]) summary::after{font-size:.85cqw}
+ .deck-projects .academy-grid .project{padding:1.25cqw;gap:.75cqw}
+ .project-visual{aspect-ratio:2.15/1;border-radius:.45cqw;margin-bottom:.35cqw}
+ .project-visual .visual-label{font-size:.72cqw;left:.8cqw;top:.75cqw}
+ .deck-projects .academy-grid .project h3{font-size:2.1cqw}
+ .deck-projects .academy-grid .project p{font-size:1.29cqw;line-height:1.4}
+ .deck-projects .academy-grid .project .source{font-size:1.05cqw;margin-top:auto;padding-bottom:.3cqw}
+ .deck-assistant .assistant{padding:1.8cqw 2.2cqw}
+ .deck-assistant .assistant-head h3{font-size:3.65cqw}
+ .deck-assistant .architecture{margin:1.5cqw 0 0;padding:1.25cqw 1.5cqw}
+ .deck-assistant .architecture figcaption{font-size:.95cqw}
+ .deck-assistant .hub{font-size:1.5cqw;margin:0 auto 1.7cqw;padding:.7cqw 1.5cqw}
+ .deck-assistant .role{padding:1.15cqw 1.25cqw}
+ .deck-assistant .role h4{font-size:1.35cqw}
+ .deck-assistant .role p{font-size:1.15cqw}
+ .deck-assistant .pilot-note{margin-top:1.25cqw}
+ .deck-next .deck-title{font-size:4.8cqw;letter-spacing:-.055em;margin:1cqw 0 1.65cqw;color:#eef4fb}
+ .deck-next .perspectives-grid{margin:.55cqw 0 0;gap:1.2cqw}
+ .deck-next .perspectives-grid .project{padding:2.05cqw;gap:1.05cqw;justify-content:flex-start;border-radius:.65cqw}
+ .deck-next .perspectives-grid .project::before{font-size:5cqw;margin-bottom:1.05cqw}
+ .deck-next .project h3{font-size:2.35cqw;line-height:1.12}
+ .deck-next .project p{font-size:1.38cqw;line-height:1.48}
+}
+@media(max-width:899px), (max-aspect-ratio:4/3){
+ .deck-slide:not(.deck-cover) .deck-frame::before,.deck-slide:not(.deck-cover) .deck-frame::after{display:none}
+}
+@media(max-width:480px){.deck-sir #sir .sir-stats .sir-stat{border-right:0;border-bottom:1px solid #c5d1e1}.deck-sir #sir .sir-stats .sir-stat:last-child{border-bottom:0}}
+@media print{.deck-cover .report-cover,.deck-next,.deck-next .deck-frame{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* Preserve the complete laboratory mark inside its visual panel. */
+.project-visual.visual-platform img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height:64%;width:auto;max-width:55%;max-height:64%}
