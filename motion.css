@@ -1,0 +1,106 @@
+/* Presenter motion: animate content only when a slide becomes current.
+   All content remains available without animation or JavaScript. */
+@keyframes deck-reveal {
+  from { opacity: 0; translate: 0 12px; }
+  to   { opacity: 1; translate: 0 0; }
+}
+@keyframes deck-reveal-side {
+  from { opacity: 0; translate: 15px 0; }
+  to   { opacity: 1; translate: 0 0; }
+}
+@keyframes deck-reveal-soft {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@media screen and (prefers-reduced-motion:no-preference) {
+  .deck-slide.is-current :is(
+    .cover-header,.cover-overline,.cover-start,.cover-footer,.deck-inner > .eyebrow,
+    .deck-inner > .deck-title,.deck-inner > .deck-lead,
+    .city-copy,.crest,.municipal-grid > .project,
+    .feature-copy,.workflow > li,.sim-copy,.sim-preview,
+    .sir-top,.sir-stat,.sir-columns h4,.sir-columns ol > li,
+    .sir-gallery > figure,.sir-credit,
+    .deck-game-copy,.deck-game-screen,
+    .assistant-head,.architecture figcaption,.hub,.roles > .role,.pilot-note,
+    .academy-grid > .project,.perspectives-grid > .project
+  ) {
+    animation: deck-reveal .48s cubic-bezier(.17,.72,.23,1) both;
+    animation-delay: var(--reveal-delay,0s);
+  }
+
+  /* Small accent on the cover, without replacing its original entry sequence. */
+  .deck-cover .cover-overline{--reveal-delay:.03s}
+  .deck-cover .cover-start{--reveal-delay:.35s}
+  .deck-cover .cover-footer{--reveal-delay:.4s}
+  .deck-cover .cover-header{--reveal-delay:0s}
+
+  /* Start with context, then bring in the things the presenter is pointing at. */
+  .deck-inner > .deck-title {--reveal-delay:.06s}
+  .deck-inner > .deck-lead {--reveal-delay:.12s}
+  .deck-city .city-copy {--reveal-delay:.03s}
+  .deck-city .crest {--reveal-delay:.14s}
+  .deck-city .municipal-grid > .project:nth-child(1) {--reveal-delay:.22s}
+  .deck-city .municipal-grid > .project:nth-child(2) {--reveal-delay:.34s}
+
+  .deck-city-tools .feature-copy {--reveal-delay:.17s}
+  .deck-city-tools .workflow li:nth-child(1) {--reveal-delay:.21s}
+  .deck-city-tools .workflow li:nth-child(2) {--reveal-delay:.28s}
+  .deck-city-tools .workflow li:nth-child(3) {--reveal-delay:.35s}
+  .deck-city-tools .sim-copy {--reveal-delay:.35s}
+  .deck-city-tools.is-current .sim-preview {animation-name:deck-reveal-side;--reveal-delay:.41s}
+
+  /* Community: numbers, chronology and photographs reveal in parallel. */
+  .deck-sir .sir-top {--reveal-delay:.06s}
+  .deck-sir .sir-stat:nth-child(1) {--reveal-delay:.15s}
+  .deck-sir .sir-stat:nth-child(2) {--reveal-delay:.22s}
+  .deck-sir .sir-stat:nth-child(3) {--reveal-delay:.29s}
+  .deck-sir .sir-columns h4 {--reveal-delay:.27s}
+  .deck-sir .sir-columns ol > li:nth-child(1) {--reveal-delay:.32s}
+  .deck-sir .sir-columns ol > li:nth-child(2) {--reveal-delay:.37s}
+  .deck-sir .sir-columns ol > li:nth-child(3) {--reveal-delay:.42s}
+  .deck-sir .sir-columns ol > li:nth-child(4) {--reveal-delay:.47s}
+  .deck-sir .sir-columns ol > li:nth-child(5) {--reveal-delay:.52s}
+  .deck-sir .sir-columns ol > li:nth-child(6) {--reveal-delay:.57s}
+  .deck-sir .sir-columns ol > li:nth-child(7) {--reveal-delay:.62s}
+  .deck-sir .sir-gallery > figure:nth-child(1) {--reveal-delay:.28s}
+  .deck-sir .sir-gallery > figure:nth-child(2) {--reveal-delay:.37s}
+  .deck-sir .sir-gallery > figure:nth-child(3) {--reveal-delay:.46s}
+  .deck-sir .sir-credit {--reveal-delay:.52s}
+
+  .deck-game .deck-game-copy {--reveal-delay:.09s}
+  .deck-game.is-current .deck-game-screen {animation-name:deck-reveal-side;--reveal-delay:.22s}
+
+  /* The architecture forms from the central hub out to the three roles. */
+  .deck-assistant .assistant-head {--reveal-delay:.07s}
+  .deck-assistant .architecture figcaption {--reveal-delay:.19s}
+  .deck-assistant .hub {--reveal-delay:.25s}
+  .deck-assistant .roles > .role:nth-child(1) {--reveal-delay:.36s}
+  .deck-assistant .roles > .role:nth-child(2) {--reveal-delay:.43s}
+  .deck-assistant .roles > .role:nth-child(3) {--reveal-delay:.50s}
+  .deck-assistant .pilot-note {--reveal-delay:.58s}
+  .deck-assistant.is-current .roles::before,.deck-assistant.is-current .hub::after {
+    animation:deck-reveal-soft .3s ease-out .32s both;
+  }
+
+  .deck-projects .academy-grid > .project:nth-child(1) {--reveal-delay:.18s}
+  .deck-projects .academy-grid > .project:nth-child(2) {--reveal-delay:.26s}
+  .deck-projects .academy-grid > .project:nth-child(3) {--reveal-delay:.34s}
+  .deck-projects .academy-grid > .project:nth-child(4) {--reveal-delay:.42s}
+  .deck-next .perspectives-grid > .project:nth-child(1) {--reveal-delay:.18s}
+  .deck-next .perspectives-grid > .project:nth-child(2) {--reveal-delay:.28s}
+  .deck-next .perspectives-grid > .project:nth-child(3) {--reveal-delay:.38s}
+}
+@media screen and (prefers-reduced-motion:no-preference) and (max-width:899px),
+       screen and (prefers-reduced-motion:no-preference) and (max-aspect-ratio:4/3) {
+  .deck-cover.is-current .cover-copy {animation:deck-reveal .45s ease-out both;}
+  .deck-cover.is-current .cover-proof {animation:deck-reveal .45s ease-out both;}
+  .deck-cover.is-current .metric-projects{animation-delay:.10s}
+  .deck-cover.is-current .metric-courses{animation-delay:.18s}
+  .deck-cover.is-current .metric-students{animation-delay:.26s}
+  .deck-cover.is-current .metric-environment{animation-delay:.34s}
+}
+@media print, (prefers-reduced-motion:reduce) {
+  .slide-deck *, .slide-deck *::before, .slide-deck *::after {
+    animation:none!important;
+  }
+}
