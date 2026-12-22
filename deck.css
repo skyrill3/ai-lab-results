@@ -1,0 +1,161 @@
+/* A responsive web presentation. The projected desktop frame stays exactly 16:9. */
+.slide-deck{width:100%;margin:0}
+.deck-slide{position:relative;display:grid;place-items:center;width:100%;margin:0;padding:0;scroll-margin-top:0}
+.deck-frame{position:relative;width:100%;background:inherit;isolation:isolate}
+.deck-inner{box-sizing:border-box;padding:clamp(1.35rem,4.5vw,3rem);width:100%;max-width:100%;margin:auto}
+.deck-slide .deck-title{font-size:clamp(2rem,4.8vw,4.25rem);line-height:1.07;letter-spacing:-.05em;color:#1a2446;margin:.55rem 0 1.1rem;max-width:25ch}
+.deck-lead{color:var(--soft,#454c60);font-size:clamp(1rem,1.8vw,1.24rem);line-height:1.5;margin:0 0 1rem}
+.deck-slide .eyebrow{color:#274194;margin:0}
+.deck-cover .hero_hero__Cab7O{width:100%;min-height:86svh;overflow:hidden}
+.deck-cover .header_header__RtJAw{position:absolute;top:0;left:0;right:0;max-width:100%;z-index:9}
+.deck-city .deck-inner{padding-top:clamp(1.8rem,5vw,3rem)}
+.deck-city .city-intro{min-height:0;gap:1rem}
+.deck-city-tools .deck-city-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1rem}
+.deck-city-tools .feature{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:1.1rem;margin:0}
+.deck-city-tools .deck-simulator{display:grid}
+.deck-city-tools .deck-simulator .project{justify-content:center}
+.deck-city-tools .deck-simulator .availability{margin-top:1rem}
+.deck-slide #sir{margin:0;border:0;padding:0;background:transparent;box-shadow:none}
+.deck-sir #sir .sir-top{margin-top:.5rem}
+.deck-sir #sir .sir-kicker{display:none}
+.deck-sir #sir h3{font-size:clamp(2rem,4.7vw,3.8rem);max-width:none;color:#1a2446}
+.deck-sir #sir .sir-stats .sir-stat{background:white}
+.deck-sir #sir .sir-gallery figure:first-child{grid-column:span 2}
+.deck-sir #sir .sir-gallery img{background:#dfe7f6}
+.deck-game-layout{display:grid;grid-template-columns:.75fr 1.25fr;align-items:center;gap:clamp(1.4rem,4vw,3rem)}
+.deck-game-copy p{font-size:clamp(1rem,1.7vw,1.2rem);line-height:1.6;color:var(--soft);margin:0 0 1.5rem}
+.deck-game-copy .sir-kicker{color:#4966b2;display:block;font-size:.84rem;font-weight:650;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.75rem}
+.deck-game-screen{min-width:0}
+.deck-game-screen details{border:1px solid #cdd7ee;border-radius:1rem;overflow:hidden;background:#10182d;color:white}
+.deck-game-screen summary{display:flex;align-items:center;justify-content:center;padding:1rem;gap:.7rem;cursor:pointer;color:white;font-weight:650;list-style:none;background:#2944a1}
+.deck-game-screen summary::-webkit-details-marker{display:none}
+.deck-game-screen details:not([open]) summary{aspect-ratio:16/10;background:radial-gradient(ellipse at 50% 12%,#354e9b,#121c3b 60%,#0a1023);flex-direction:column;text-align:center;padding:2rem}
+.deck-game-screen details:not([open]) summary::before{content:"СИР / RE:CODE";color:#afc7ff;letter-spacing:.14em;font-size:1rem}
+.deck-game-screen details:not([open]) summary::after{content:"1,5 часа разработки";font-weight:450;color:#aebef2;font-size:.8rem}
+.deck-game-placeholder{display:none!important}
+.deck-game-screen iframe{display:block;width:100%;aspect-ratio:16/10;border:0;background:#07070c}
+.deck-game-screen .sir-controls{font-size:.76rem;line-height:1.4;padding:.55rem .85rem;color:#d1daf4}
+.deck-assistant .assistant{margin:.9rem 0 0}
+.deck-projects .academy-grid{margin-top:.6rem}
+.deck-next .perspectives-grid{margin-top:1rem}
+.deck-controls{position:fixed;bottom:max(.6rem,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;z-index:100;gap:.3rem;padding:.34rem;border-radius:999px;background:#17213aeb;border:1px solid #ffffff3d;color:white;box-shadow:0 6px 22px #17213a29;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.deck-controls button{border:0;border-radius:100%;width:2.55rem;height:2.55rem;font:600 1.05rem/1 system-ui,sans-serif;background:#ffffff13;color:white;cursor:pointer}
+.deck-controls button:hover{background:#ffffff30}
+.deck-controls button:disabled{opacity:.27;cursor:default}
+.deck-controls button:focus-visible,.deck-controls select:focus-visible{outline:2px solid #a9c0ff;outline-offset:2px}
+.deck-position{display:flex;align-items:center;gap:.5rem;padding:0 .25rem}
+#deck-count{font:550 .75rem/1.1 system-ui;color:#c4d2fb;white-space:nowrap}
+#deck-select{max-width:15rem;background:#17213a;color:white;border:0;font:500 .8rem/1.2 system-ui,sans-serif;padding:.6rem .32rem;border-radius:.3rem;cursor:pointer}
+@media(max-width:670px){
+ .deck-game-layout,.deck-city-tools .deck-city-grid{grid-template-columns:1fr}
+ .deck-slide .city-intro .city-copy{grid-row:auto}
+ .deck-inner{padding-bottom:4.7rem}
+ .deck-controls{max-width:calc(100% - 1rem)}
+ #deck-select{max-width:clamp(5rem,32vw,10rem)}
+ #deck-count{font-size:.68rem}
+ .deck-controls button{height:2.3rem;width:2.3rem}
+}
+@media(min-width:900px) and (min-aspect-ratio:4/3){
+ .deck-slide{height:100svh;min-height:100svh;overflow:hidden;background:#f4f6fb;scroll-snap-align:start}
+ .deck-cover{background:var(--background,#f4f6fb)}
+ .deck-next{background:#e5e9f8}
+ .deck-frame{width:min(100vw,calc(100svh * 16 / 9));height:min(100svh,56.25vw);aspect-ratio:16/9;container-type:inline-size;overflow:hidden}
+ .deck-inner{box-sizing:border-box;display:flex;flex-direction:column;width:100%;height:100%;padding:2.7cqw 4.6cqw 5.0cqw;max-width:none;margin:0;overflow:hidden}
+ .deck-slide .deck-title{font-size:3.85cqw;line-height:1.04;letter-spacing:-.06em;margin:.45cqw 0 1.45cqw;max-width:none}
+ .deck-slide .eyebrow{font-size:.95cqw;line-height:1.35;letter-spacing:.1em}
+ .deck-lead{font-size:1.4cqw;line-height:1.45;margin:0 0 1.2cqw}
+ .deck-cover .hero_hero__Cab7O{width:min(100vw,calc(100svh * 16 / 9));height:min(100svh,56.25vw);min-height:0;padding:4.25cqw 3cqw 4.8cqw;overflow:hidden;box-sizing:border-box}
+ .deck-cover .hero_title__L7lp_{font-size:8.3cqw}
+ .deck-cover .hero_affiliation__x9aBV{font-size:2.25cqw}
+ .deck-cover .hero_mission__oe8YW{font-size:1.3cqw;line-height:1.55;max-width:54ch;margin-top:2cqw}
+ .deck-city .deck-inner{padding:2.8cqw 4.6cqw 4.9cqw}
+ .deck-city .city-intro{padding:.1cqw 0 1.6cqw;min-height:0;gap:2cqw;flex:0 0 auto}
+ .deck-city .city-intro::before{inset:-2cqw -6cqw -.5cqw 31%;opacity:.58;background-size:min(100%,52cqw) auto}
+ .deck-city .city-copy{max-width:67cqw}
+ .deck-city h2{font-size:4.25cqw;line-height:1.04;max-width:21ch;margin:.55cqw 0 1cqw}
+ .deck-city .intro{font-size:1.35cqw;line-height:1.47;max-width:51cqw}
+ .deck-city .city-intro .source{font-size:1.04cqw;margin-top:1.2cqw}
+ .deck-city .crest{width:6.1cqw;border-radius:.9cqw}
+ .deck-city .municipal-grid{margin-top:1.5cqw;gap:1.25cqw;flex:1;min-height:0}
+ .deck-slide .project{padding:1.65cqw 1.9cqw;gap:.72cqw;min-width:0;min-height:0;border-radius:.85cqw}
+ .deck-slide .project h3{font-size:1.95cqw;line-height:1.16;letter-spacing:-.036em}
+ .deck-slide .project p{font-size:1.25cqw;line-height:1.47}
+ .deck-slide .status{font-size:.87cqw;padding:.34cqw .62cqw}
+ .deck-slide .source{font-size:1.02cqw;line-height:1.4}
+ .deck-city .project .source{padding:.65cqw .85cqw;border-radius:.5cqw;font-size:1.02cqw}
+ .deck-city-tools .deck-city-grid{flex:1;min-height:0;gap:1.3cqw;grid-template-columns:1.15fr .85fr}
+ .deck-city-tools .feature{padding:1.7cqw 2.2cqw;gap:1.05cqw;justify-content:center}
+ .deck-city-tools .feature h3{font-size:3.1cqw;margin:.7cqw 0;max-width:none}
+ .deck-city-tools .feature p{font-size:1.35cqw;line-height:1.48}
+ .deck-city-tools .workflow{gap:.5cqw}
+ .deck-city-tools .workflow li{font-size:1.15cqw;padding:.62cqw .85cqw;gap:.55cqw}
+ .deck-city-tools .workflow li::before{flex-basis:1.85cqw;font-size:.8cqw}
+ .deck-city-tools .deck-simulator .project h3{font-size:2.5cqw;max-width:16ch}
+ .deck-city-tools .deck-simulator .availability{margin-top:.8cqw}
+ .deck-sir .deck-inner{padding-top:2.45cqw}
+ .deck-sir #sir{flex:1;min-height:0;margin:0;padding:0}
+ .deck-sir #sir .sir-top{margin:.35cqw 0 .95cqw}
+ .deck-sir #sir h3{font-size:3.48cqw;line-height:1.06;letter-spacing:-.045em;margin:0 0 .45cqw}
+ .deck-sir #sir .sir-intro{font-size:1.26cqw;line-height:1.42;max-width:76cqw}
+ .deck-sir #sir .sir-stats{gap:1cqw;margin:0 0 1.05cqw}
+ .deck-sir #sir .sir-stats .sir-stat{display:flex;align-items:center;gap:.85cqw;padding:.75cqw 1cqw;border-radius:.8cqw;background:#fff}
+ .deck-sir #sir .sir-stats .sir-stat strong{font-size:3.25cqw;line-height:1}
+ .deck-sir #sir .sir-stats .sir-stat span{font-size:.95cqw;line-height:1.35;margin:0}
+ .deck-sir #sir .sir-columns{grid-template-columns:1.18fr .82fr;gap:1.7cqw}
+ .deck-sir #sir h4{font-size:1.35cqw;margin:0 0 .55cqw}
+ .deck-sir #sir li{grid-template-columns:2.25cqw 1fr;gap:.7cqw;font-size:1.18cqw;min-height:2.82cqw;padding:.39cqw 0;line-height:1.3}
+ .deck-sir #sir li::before{font-size:.9cqw;padding:.28cqw;border-radius:.35cqw}
+ .deck-sir #sir .sir-gallery{gap:.5cqw}
+ .deck-sir #sir .sir-gallery figure img{height:7.3cqw;width:100%;aspect-ratio:unset;object-fit:cover}
+ .deck-sir #sir .sir-gallery figure:first-child img{height:10.6cqw;aspect-ratio:unset}
+ .deck-sir #sir figure a{border-radius:.55cqw}
+ .deck-sir #sir figcaption,.deck-sir #sir .sir-credit{font-size:.72cqw;line-height:1.28;margin:.24cqw 0 0}
+ .deck-game .deck-game-layout{flex:1;min-height:0;grid-template-columns:.72fr 1.28fr;gap:2cqw}
+ .deck-game .sir-kicker{font-size:.92cqw;margin-bottom:.45cqw}
+ .deck-game .deck-title{font-size:3.9cqw;max-width:12ch}
+ .deck-game .deck-game-copy p{font-size:1.27cqw;line-height:1.5;margin:0 0 1.5cqw}
+ .deck-game .button{font-size:1.05cqw;min-height:2.7cqw;padding:.7cqw .95cqw}
+ .deck-game-screen details{border-radius:.9cqw}
+ .deck-game-screen summary{font-size:1.2cqw;padding:.65cqw .9cqw}
+ .deck-game-screen details:not([open]) summary::before{font-size:1.15cqw}
+ .deck-game-screen details:not([open]) summary::after{font-size:.9cqw}
+ .deck-game-screen details:not([open]) summary{font-size:1.7cqw;max-height:31cqw}
+ .deck-game-screen iframe{max-height:31cqw}
+ .deck-game-screen .sir-controls{font-size:.74cqw;padding:.5cqw .7cqw}
+ .deck-assistant .assistant{flex:1;min-height:0;padding:1.5cqw 2.1cqw;margin:.9cqw 0 0;display:flex;flex-direction:column;justify-content:center;border-radius:1cqw}
+ .deck-assistant .assistant-head{gap:1cqw}
+ .deck-assistant .assistant h3{font-size:3.6cqw;line-height:1.05;margin:.6cqw 0 .65cqw}
+ .deck-assistant .assistant p{font-size:1.27cqw;line-height:1.45}
+ .deck-assistant .button{font-size:1.03cqw;min-height:2.8cqw;padding:.75cqw 1cqw}
+ .deck-assistant .architecture{margin:1.2cqw 0 0;padding:.9cqw 1.4cqw}
+ .deck-assistant .architecture figcaption{font-size:.86cqw;margin:0 0 .7cqw}
+ .deck-assistant .hub{font-size:1.3cqw;margin:0 auto 1.6cqw;padding:.55cqw 1.25cqw}
+ .deck-assistant .hub span{font-size:.94cqw}
+ .deck-assistant .hub::after{height:.8cqw}
+ .deck-assistant .roles{gap:.65cqw}
+ .deck-assistant .roles::before{inset:-.8cqw 16.3% auto}
+ .deck-assistant .role::before{height:.8cqw}
+ .deck-assistant .role{padding:.85cqw}
+ .deck-assistant .role h4{font-size:1.13cqw;margin:0 0 .3cqw}
+ .deck-assistant .role p{font-size:1.03cqw;line-height:1.4}
+ .deck-assistant .pilot-note{margin-top:.9cqw}
+ .deck-projects .academy-grid{margin:.4cqw 0 0;flex:1;min-height:0;grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:1cqw}
+ .deck-projects .project{padding:1.3cqw 1.7cqw}
+ .deck-projects .project h3{font-size:1.8cqw}
+ .deck-next .perspectives-grid{flex:1;min-height:0;margin:1cqw 0 0;gap:1.2cqw;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .deck-next .project{justify-content:center}
+ .deck-next .project h3{font-size:2.1cqw}
+ .deck-next .project p{font-size:1.3cqw}
+ html.deck-mode,html.deck-mode body{overflow:hidden}
+ html.deck-mode .deck-slide:not(.is-current){display:none}
+}
+@media print{
+ .deck-controls{display:none!important}
+ .deck-slide{display:block!important;break-after:page;min-height:auto;height:auto;overflow:visible}
+ .deck-frame{width:100%;height:auto;aspect-ratio:16/9;overflow:visible}
+}
+.deck-game-screen details:not([open]) > :not(summary){display:none!important}
+#main-content.slide-deck{padding-top:0!important}
+.deck-game-screen details:not([open]) summary{width:100%;min-width:0}
+.deck-sir #sir .sir-gallery figure:first-child img{object-position:center 66%}
+
