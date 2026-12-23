@@ -166,3 +166,34 @@
 
 /* Preserve the complete laboratory mark inside its visual panel. */
 .project-visual.visual-platform img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height:64%;width:auto;max-width:55%;max-height:64%}
+
+/* 08 / Strategy: two equal priorities, explicit outcomes. */
+.deck-next .priorities-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.deck-next .priorities-grid .priority-card{display:flex;flex-direction:column;align-items:stretch;border:1px solid #506b8b;border-top:3px solid #88b9e6;background:#20354f;border-radius:10px;padding:1.35rem;gap:1rem;min-width:0}
+.deck-next .priorities-grid .priority-card::before{display:none}
+.deck-next .priority-top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #506b8b;padding-bottom:.8rem}
+.deck-next .priority-number{font-size:clamp(2rem,5vw,3.6rem);font-weight:630;line-height:.95;letter-spacing:-.065em;color:#a8c8ee;font-variant-numeric:tabular-nums}
+.deck-next .priority-domain,.deck-next .priority-label{font-size:.7rem;line-height:1.2;font-weight:650;letter-spacing:.13em;color:#b5cfee;text-transform:uppercase}
+.deck-next .priority-academy{border-top-color:#8ac3b3!important}
+.deck-next .priority-academy .priority-number,.deck-next .priority-academy .priority-domain,.deck-next .priority-academy .priority-label{color:#a4d5c8}
+.deck-next .priority-card h3{font-size:clamp(1.45rem,3.1vw,2.3rem);line-height:1.1;letter-spacing:-.035em;margin:0;max-width:24ch}
+.deck-next .priority-card .priority-description{font-size:1.05rem;line-height:1.55;color:#d8e5f3;margin:0}
+.deck-next .priority-outcome{border-top:1px solid #506b8b;margin-top:auto;padding-top:.95rem;display:grid;gap:.5rem}
+.deck-next .priority-outcome p{font-size:1.06rem;font-weight:600;line-height:1.36;color:#f2f6fb;margin:0}
+@media (min-width:900px) and (min-aspect-ratio:4/3){
+ .deck-next .deck-inner{padding-top:3.6cqw;padding-bottom:5.4cqw}
+ .deck-next .deck-title{font-size:4.35cqw;letter-spacing:-.05em;margin:1.1cqw 0 2.1cqw}
+ .deck-next .priorities-grid{margin:0;gap:1.55cqw;flex:1;min-height:0}
+ .deck-next .priorities-grid .priority-card{padding:2.05cqw 2.2cqw;gap:1.35cqw;border-radius:.75cqw}
+ .deck-next .priority-top{padding-bottom:1.15cqw}
+ .deck-next .priority-number{font-size:4.45cqw}
+ .deck-next .priority-domain,.deck-next .priority-label{font-size:.88cqw}
+ .deck-next .priority-card h3{font-size:2.72cqw;line-height:1.1;max-width:25ch}
+ .deck-next .priority-card .priority-description{font-size:1.52cqw;line-height:1.44}
+ .deck-next .priority-outcome{padding-top:1.15cqw;gap:.6cqw;min-height:9.2cqw;box-sizing:border-box;align-content:start}
+ .deck-next .priority-outcome p{font-size:1.52cqw;line-height:1.33}
+}
+@media (max-width:899px), (max-aspect-ratio:4/3){
+ .deck-next .priorities-grid{grid-template-columns:1fr}
+ .deck-next .priority-card h3{max-width:unset}
+}
