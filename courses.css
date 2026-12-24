@@ -45,3 +45,38 @@
  .deck-courses.is-current .course-card:nth-child(5){animation-delay:.44s}
  .deck-courses.is-current .course-card:nth-child(6){animation-delay:.51s}
 }
+
+/* Explicit attribution: the first group is developed by the lab; the second with the lab's participation. */
+.course-group-label{grid-column:1/-1;display:flex;align-items:center;gap:.65rem;min-width:0}
+.course-group-label span{display:inline-flex;align-items:center;padding:.34rem .65rem;background:#dce7f8;color:#234584;border-radius:.32rem;font-size:.81rem;font-weight:690;letter-spacing:.015em}
+.course-group-label i{flex:1;height:1px;background:#d3ddeb}
+.course-group-shared span{background:#e8eef3;color:#4b617a}
+.deck-courses .courses-grid .lab-developed{background:#eaf0f9;border-top-color:#1e4e9a}
+.deck-courses .courses-grid .lab-partner{background:#fff;border-top-color:#859ab9}
+.deck-courses .course-director{font-size:.87rem;line-height:1.28;color:#2c4569;font-weight:530}
+.deck-courses .course-director strong{font-weight:690}
+.deck-courses .course-card .source{margin-top:auto}
+.deck-projects .project-collaboration{font-weight:640;color:#26496f;line-height:1.33;margin-top:.25rem}
+@media(min-width:900px) and (min-aspect-ratio:4/3){
+ .deck-courses .courses-heading{margin-bottom:.55cqw}
+ .deck-courses .courses-grid{grid-template-rows:auto minmax(0,1fr) auto minmax(0,1.08fr);gap:.52cqw .95cqw}
+ .course-group-label{gap:.65cqw}
+ .course-group-label span{font-size:.92cqw;padding:.26cqw .64cqw;border-radius:.27cqw}
+ .deck-courses .course-card{padding:.86cqw 1.24cqw;gap:.36cqw}
+ .deck-courses .course-card h3{margin:.23cqw 0 0;font-size:1.72cqw;line-height:1.11}
+ .deck-courses .course-card p{font-size:1.04cqw;line-height:1.31}
+ .deck-courses .course-director{font-size:.99cqw;line-height:1.25}
+ .deck-courses .course-card .source{font-size:.96cqw}
+ .deck-courses .course-hours b{font-size:2.1cqw}
+ .deck-projects .project-collaboration{font-size:1.06cqw;line-height:1.31}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+ .deck-courses.is-current .course-group-label{animation:deck-reveal .38s ease-out both}
+ .deck-courses.is-current .course-card:nth-of-type(1){animation-delay:.13s}
+ .deck-courses.is-current .course-card:nth-of-type(2){animation-delay:.20s}
+ .deck-courses.is-current .course-card:nth-of-type(3){animation-delay:.27s}
+ .deck-courses.is-current .course-group-shared{animation-delay:.34s}
+ .deck-courses.is-current .course-card:nth-of-type(4){animation-delay:.40s}
+ .deck-courses.is-current .course-card:nth-of-type(5){animation-delay:.47s}
+ .deck-courses.is-current .course-card:nth-of-type(6){animation-delay:.54s}
+}
